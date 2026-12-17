@@ -46,11 +46,33 @@ class PackageTests(unittest.TestCase):
                 name, data = transform(info.filename, current.read(info.filename))
                 changed.writestr(package.zip_info(name), data)
 
+    def test_vendored_slash_command_is_narrow_exception(self):
+        package.reject_leaks("vendor/ponytail/SKILL.md", b"Switch: `/ponytail lite|full|ultra`.")
+        for path, data in [("SKILL.md", b"`/ponytail lite|full|ultra`"),
+                           ("vendor/ponytail/SKILL.md", b"`/ponytail lite|full|ultra` /Users/private/secret"),
+                           ("vendor/ponytail/SKILL.md", b"/ponytail/secret")]:
+            with self.assertRaises(package.PackageError):
+                package.reject_leaks(path, data)
+
     def test_release_has_authoritative_package_version(self):
         skill = (REPO / "SKILL.md").read_bytes()
-        self.assertEqual(package.package_version(skill), "2.4.0")
+        self.assertEqual(package.package_version(skill), "3.0.0")
         first_title = (REPO / "references/PROTOCOL.md").read_text(encoding="utf-8").splitlines()[0]
         self.assertNotRegex(first_title, r"\d+\.\d+\.\d+")
+
+    def test_distributed_policy_disables_implicit_use_and_keeps_manual_entry(self):
+        import yaml  # Development dependency only.
+
+        policy_path = "agents/openai.yaml"
+        (self.root / policy_path).write_bytes((REPO / policy_path).read_bytes())
+        self.git("add", policy_path)
+        self.git("-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
+                 "-c", "commit.gpgsign=false", "commit", "-qm", "use distribution policy")
+        self.commit = self.git("rev-parse", "HEAD")
+        with zipfile.ZipFile(self.build()) as archive:
+            metadata = yaml.safe_load(archive.read(package.ARCHIVE_ROOT + "/" + policy_path))
+        self.assertIs(metadata["policy"]["allow_implicit_invocation"], False)
+        self.assertIn("$" + package.SKILL_NAME, metadata["interface"]["default_prompt"])
 
     def test_runtime_has_exactly_five_governance_templates(self):
         templates = sorted(path for path in package.RUNTIME_FILES if path.startswith("templates/"))

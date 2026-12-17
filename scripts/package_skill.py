@@ -31,10 +31,18 @@ RUNTIME_FILES = (
     "references/COORDINATION.md",
     "references/INSTALL.md",
     "references/PERFORMANCE.md",
+    "references/PONYTAIL.md",
+    "references/EXECUTION.md",
+    "references/FRONTEND_QUALITY.md",
+    "references/pure-minimal-2.0.md",
     "scripts/check_completion.py",
     "scripts/package_skill.py",
     "scripts/coordinator.py",
     "scripts/handoff.py",
+    "scripts/ponytail.py",
+    "vendor/ponytail/SKILL.md",
+    "vendor/ponytail/LICENSE",
+    "vendor/ponytail/SOURCE.json",
     "scripts/install_skill.py",
     "templates/AGENTS.template.md",
     "templates/DECISIONS.template.md",
@@ -163,6 +171,10 @@ def reject_leaks(path, data):
             line = line[len(ENV_SHEBANG):]
         line = PLACEHOLDER_TOKEN_RE.sub("", line)
         line = GENERIC_PATH_RE.sub("", line)
+        if path == "vendor/ponytail/SKILL.md":
+            # Upstream slash command is public syntax, not a local file locator.
+            command = "`" + PATH_SEPARATOR + "ponytail lite|full|ultra`"
+            line = line.replace(command, "`ponytail lite|full|ultra`")
         require(POSIX_PATH_RE.search(line) is None, "Rejected absolute POSIX path in " + path)
         require(WINDOWS_DRIVE_PATH_RE.search(line) is None, "Rejected absolute Windows drive path in " + path)
         require(WINDOWS_UNC_PATH_RE.search(line) is None, "Rejected absolute Windows UNC path in " + path)

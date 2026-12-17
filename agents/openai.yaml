@@ -1,4 +1,7 @@
 interface:
   display_name: "许愿机（测试版）"
-  short_description: "按目标推进项目，检查结果并保存可继续的状态"
+  short_description: "仅在你明确要求时，协助澄清目标、推进项目并验证结果"
   default_prompt: "用 $project-development 从项目现状继续完成我的目标。"
+
+policy:
+  allow_implicit_invocation: false

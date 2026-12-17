@@ -8,8 +8,8 @@
   "status": "READY",
   "approval_ref": "<actual authorization reference>",
   "scope": {
-    "outcome": "<authorized outcome>",
-    "acceptance": ["<observable criterion>"],
+    "outcome": "<goal, relevant context, expected output and boundaries>",
+    "acceptance": ["<AC ID, precondition, action, expected state, recovery and verification>"],
     "assessment": {
       "risk": "low",
       "reversibility": "<rollback and consequences>",
@@ -37,6 +37,15 @@ Use a portable contributor alias (including main if it implements); actual nativ
 
 <Question, bounded experiment and stop condition if uncertain; default up to 15 minutes or two experiments, then reassess. Three failed verification cycles by default; no repeated blind retries.>
 
+## Evidence when applicable
+
+For development, record the actual Ponytail path, pinned revision, full mode
+or explicit override, reuse decision, checks and limitations. Record useful
+optional skills or why none were needed. For new installations include source,
+hash, permission, location and availability check. Keep machine paths private.
+For changed UI, link inspected candidate screenshots, actions, boundary
+states and unverified platforms. See references/FRONTEND_QUALITY.md.
+
 ## Result / next action
 
-<Commands, observations, candidate, private evidence locator alias, remaining limits, next action. Record measured elapsed work/wait and attempts where available; Token/cost UNAVAILABLE unless measured. Link history instead of copying it. Task completion is not Human acceptance.>
+<Evidence per criterion, corrections and remaining risks, candidate, private evidence alias, blockers and next action. Record measured elapsed work/wait and attempts where available; Token/cost UNAVAILABLE unless measured. Link history instead of copying it. Task completion is not Human acceptance.>

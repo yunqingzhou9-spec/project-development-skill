@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.0.0] - 2026-12-17
+
+- 许愿机默认关闭。仅明确调用后在同一个目标内生效，退出、完成或切换目标即结束。
+- 精简入口和项目模板，按任务加载需求、执行、验收与设计规范。新增长任务停止条件、隔离对比和交付前实测。
+- 保留内置 Ponytail、首次联网选择、离线回退、独立验证与窗口交接。包内新增执行和前端指南，使用本版安装器校验。
+
 ## [2.4.0] - 2026-10-09
 
 - 按风险、可逆性、耦合和不确定性选择工作量；低风险改动允许主智能体实施并做针对性自检，高风险工作保留分别独立的行为验证与审查。
@@ -50,3 +56,9 @@
 - 支持以 Git commit 或文件哈希绑定候选版本。
 - 提供结构化完成检查器、测试和最小项目模板。
 - 区分 Task 完成、正式验收和实际发布。
+
+
+## 2.4.1-dev.1 (unreleased)
+
+- Bundle pinned original-author Ponytail instructions, MIT license and provenance.
+- Add per-recipient consent, daily fixed-origin update staging, agent-reviewed activation, offline fallback and rollback without global skill changes.

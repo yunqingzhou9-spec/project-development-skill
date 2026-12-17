@@ -2,9 +2,9 @@
 
 ## Start here
 
-Use `$project-development`. Read `PROJECT_STATE.md`, then only your assigned Task, its approved Spec and relevant links. This project authorizes task-scoped subagent delegation for approved execution, subject to host permissions. Discussion or setup alone does not authorize implementation.
+Only use the Project Development skill when the user expressly requests it for the current goal. This file and work on the skill itself do not activate it. Read `PROJECT_STATE.md`, then only your assigned Task, its approved Spec and relevant links. This project authorizes task-scoped subagent delegation for approved execution, subject to host permissions. Discussion or setup alone does not authorize implementation.
 
-If the skill is unavailable, report it; do not invent its rules or claim independent acceptance.
+If explicitly requested but unavailable, report it; do not invent its rules or claim independent acceptance.
 
 ## Project
 
