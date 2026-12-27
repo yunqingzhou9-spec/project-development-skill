@@ -56,7 +56,7 @@ class PackageTests(unittest.TestCase):
 
     def test_release_has_authoritative_package_version(self):
         skill = (REPO / "SKILL.md").read_bytes()
-        self.assertEqual(package.package_version(skill), "3.0.0")
+        self.assertEqual(package.package_version(skill), "3.0.1")
         first_title = (REPO / "references/PROTOCOL.md").read_text(encoding="utf-8").splitlines()[0]
         self.assertNotRegex(first_title, r"\d+\.\d+\.\d+")
 
@@ -73,6 +73,19 @@ class PackageTests(unittest.TestCase):
             metadata = yaml.safe_load(archive.read(package.ARCHIVE_ROOT + "/" + policy_path))
         self.assertIs(metadata["policy"]["allow_implicit_invocation"], False)
         self.assertIn("$" + package.SKILL_NAME, metadata["interface"]["default_prompt"])
+
+    def test_frontend_design_is_not_bundled_or_required(self):
+        removed = ("FRONTEND_QUALITY.md", "pure-minimal-2.0.md")
+        with zipfile.ZipFile(self.build()) as archive:
+            members = {Path(name).name for name in archive.namelist()}
+        for name in removed:
+            self.assertNotIn(name, members)
+            self.assertFalse((REPO / "references" / name).exists())
+        for path in package.RUNTIME_FILES:
+            if path.endswith(".md"):
+                content = (REPO / path).read_text(encoding="utf-8").lower()
+                for name in removed:
+                    self.assertNotIn(name.lower(), content, path)
 
     def test_runtime_has_exactly_five_governance_templates(self):
         templates = sorted(path for path in package.RUNTIME_FILES if path.startswith("templates/"))

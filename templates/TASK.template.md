@@ -43,8 +43,6 @@ For development, record the actual Ponytail path, pinned revision, full mode
 or explicit override, reuse decision, checks and limitations. Record useful
 optional skills or why none were needed. For new installations include source,
 hash, permission, location and availability check. Keep machine paths private.
-For changed UI, link inspected candidate screenshots, actions, boundary
-states and unverified platforms. See references/FRONTEND_QUALITY.md.
 
 ## Result / next action
 

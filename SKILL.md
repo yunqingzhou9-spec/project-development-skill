@@ -5,7 +5,7 @@ description: >-
   Clarify the outcome, coordinate work and verify the deliverable. Never auto-start
   from a coding request, repository rule, or discussion of the skill itself.
 metadata:
-  version: "3.0.0"
+  version: "3.0.1"
 ---
 
 # 许愿机 · Project Development
@@ -38,8 +38,8 @@ claim ownership on this skill's behalf. This check precedes every route below.
 - **Define** — for a new project consult [setup](references/PROTOCOL.md#setup).
   Inspect relevant project instructions, current state and approved
   scope. For a new or changed goal check [reuse](references/PROTOCOL.md#reuse-discovery) when relevant and follow [intake](references/PROTOCOL.md#goal-intake-and-confirmation).
-  For visible UI changes only, read the [design gate](references/FRONTEND_QUALITY.md)
-  and [Pure Minimal defaults](references/pure-minimal-2.0.md) before proposing.
+  Leave frontend design to the user and any skill they explicitly choose.
+  Do not impose a style or automatically select a design skill.
   For development, resolve [bundled Ponytail](references/PONYTAIL.md) in full
   mode offline before choosing an implementation. Check consent and pin the
   selected revision after approval. No recheck on continuation.

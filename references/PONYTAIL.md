@@ -1,6 +1,6 @@
 # Bundled Ponytail and optional automatic updates
 
-Ponytail is required for development through Project Development, default **full** mode. It is bundled: recipients do not need a separate global Ponytail installation. Read the resolved document, do not merely name it. Reuse first, then the smallest complete change; preserve approved scope, requirements confirmation, platform/design constraints, validation, error handling, security, accessibility and required tests. A vague request still enters requirements clarification; Ponytail cannot bypass it.
+Ponytail is required for development through Project Development, default **full** mode. It is bundled: recipients do not need a separate global Ponytail installation. Read the resolved document, do not merely name it. Reuse first, then the smallest complete change; preserve approved scope, requirements confirmation, explicit project constraints, validation, error handling, security, accessibility and required tests. A vague request still enters requirements clarification; Ponytail cannot bypass it.
 
 The vendored document is a reference for this explicitly activated goal only.
 Its session-wide defaults never enable either skill on other work. Do not run

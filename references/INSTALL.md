@@ -1,6 +1,6 @@
 # 干净安装与高级命令
 
-查看 [v3.0.0 发布页](https://github.com/yunqingzhou9-spec/project-development-skill/releases/tag/v3.0.0) 中的源码提交与安装包 SHA-256。用 Git 克隆该仓库，核对 v3.0.0 标签指向的完整 Git 提交。使用该提交、同版源码中的工具和 `project-development-3.0.0.zip`。已有 ZIP 时可跳过构建。下文的 <SKILL_DIR> 和 <SOURCE_CHECKOUT> 均指向已检出该提交的仓库根目录。旧版安装器的运行文件列表不同。
+查看 [v3.0.1 发布页](https://github.com/yunqingzhou9-spec/project-development-skill/releases/tag/v3.0.1) 中的源码提交与安装包 SHA-256。用 Git 克隆该仓库，核对 v3.0.1 标签指向的完整 Git 提交。使用该提交、同版源码中的工具和 `project-development-3.0.1.zip`。已有 ZIP 时可跳过构建。下文的 <SKILL_DIR> 和 <SOURCE_CHECKOUT> 均指向已检出该提交的仓库根目录。旧版安装器的运行文件列表不同。
 
 需要 Python 3.9+、Git 和可信的本地源码。以下工具只使用标准库，无网络下载。助手先确认你授权安装的准确来源提交，再执行。不要把仓库根目录、GitHub 自动生成的整个源码压缩包或私人备份直接复制进 Skill 发现目录。
 

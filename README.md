@@ -2,7 +2,7 @@
 
 > **先陪你把目标和需求想清楚，再把它一步步做出来。**
 
-当前版本 **[3.0.0](https://github.com/yunqingzhou9-spec/project-development-skill/releases/tag/v3.0.0)**。本版只在你明确要求时启用，每次只处理一个目标。
+当前版本 **[3.0.1](https://github.com/yunqingzhou9-spec/project-development-skill/releases/tag/v3.0.1)**。本版只在你明确要求时启用，每次只处理一个目标。
 
 ## 怎样开始和退出
 
@@ -25,15 +25,19 @@ Codex 配置关闭了隐式调用。其他软件是否支持这个开关要单�
 
 确认后，它会优先复用现有工具。小改动直接做并自检，风险较高的工作分别安排独立验证和审查。两个方案难以取舍时，可先约定对比标准，再看使用同一批样例做出的原型。
 
-做长任务时，它会逐项核实完成情况，受阻时继续做不依赖该环节的部分。界面任务查看真实渲染结果并操作关键控件，数据任务用样例核对输出。未能验证的部分会明确说明。
+做长任务时，它会逐项核实完成情况，受阻时继续做不依赖该环节的部分。软件功能按约定场景检查，数据任务用样例核对输出。未能验证的部分会明确说明。
+
+## 前端设计由你选择
+
+许愿机不预设视觉风格，也不会自动挑选、安装或调用前端设计技能。你可以单独使用自己喜欢的技能，再把设计稿或要求交给许愿机实施。只做功能改动时，无需选择设计技能。
 
 ## 安装
 
-下载 [3.0.0 安装包](https://github.com/yunqingzhou9-spec/project-development-skill/releases/download/v3.0.0/project-development-3.0.0.zip)，使用 [v3.0.0 对应的 Git 仓库](https://github.com/yunqingzhou9-spec/project-development-skill/tree/v3.0.0)和[安装说明](references/INSTALL.md)核验。升级前请把现有版本备份到技能目录之外。
+下载 [3.0.1 安装包](https://github.com/yunqingzhou9-spec/project-development-skill/releases/download/v3.0.1/project-development-3.0.1.zip)，使用 [v3.0.1 对应的 Git 仓库](https://github.com/yunqingzhou9-spec/project-development-skill/tree/v3.0.1)和[安装说明](references/INSTALL.md)核验。升级前请把现有版本备份到技能目录之外。
 
 可以把这段话交给你的 AI 助手。
 
-> 请从 https://github.com/yunqingzhou9-spec/project-development-skill 安装许愿机 v3.0.0。先核实标签与发布说明中的完整提交及安装包 SHA-256，再按同版 references/INSTALL.md 离线核验。保留已有版本和本地修改，安装后检查仅限显式调用的设置。若当前软件无法保证只在我明确要求时启用，请先说明限制，暂不启用。
+> 请从 https://github.com/yunqingzhou9-spec/project-development-skill 安装许愿机 v3.0.1。先核实标签与发布说明中的完整提交及安装包 SHA-256，再按同版 references/INSTALL.md 离线核验。保留已有版本和本地修改，安装后检查仅限显式调用的设置。若当前软件无法保证只在我明确要求时启用，请先说明限制，暂不启用。
 
 ## 从一个想法开始
 
@@ -91,7 +95,7 @@ Codex 配置关闭了隐式调用。其他软件是否支持这个开关要单�
 - 同一项目同时只由一个窗口协调；不同电脑之间不会自动同步进度或阻止冲突。
 - 做好后由你体验和确认。公开发布、部署等操作，需要得到相应授权。
 
-[2.4.0 发布页](https://github.com/yunqingzhou9-spec/project-development-skill/releases/tag/v2.4.0)仅供查阅旧版本。本文的手动启用规则适用于 3.0.0。
+[2.4.0 发布页](https://github.com/yunqingzhou9-spec/project-development-skill/releases/tag/v2.4.0)仅供查阅旧版本。本文的手动启用规则适用于 3.0.1。
 
 同机协调使用稳定机器标识，网络主机名变化不会直接阻断交接；旧登记需要明确核对并迁移，不会自动推断接管权限。
 
@@ -110,7 +114,7 @@ Codex 配置关闭了隐式调用。其他软件是否支持这个开关要单�
 
 ## Ponytail 内置与自动更新
 
-安装许愿机即可使用内置的 Ponytail full 规则，无需另装技能。开发前先澄清并确认需求，再优先复用、实施最小完整改动；必要测试、设计约束及安全要求不削减。
+安装许愿机即可使用内置的 Ponytail full 规则，无需另装技能。开发前先澄清并确认需求，再优先复用、实施最小完整改动；保留必要测试、项目约束和安全要求。
 
 明确启用许愿机并确认开发任务后，使用者首次选择是否允许联网；允许后，新开发任务每天最多检查一次原作者最新 main 提交。下载只含技能说明与 MIT 许可，先审查内容再启用，保留旧版本，断网继续用已验证版本。不会在任务中途换版本，不覆盖其他独立安装的 Ponytail，也没有常驻后台程序。可随时关闭更新或回退。详见 [使用与更新规则](references/PONYTAIL.md)。
 

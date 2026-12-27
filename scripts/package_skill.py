@@ -33,8 +33,6 @@ RUNTIME_FILES = (
     "references/PERFORMANCE.md",
     "references/PONYTAIL.md",
     "references/EXECUTION.md",
-    "references/FRONTEND_QUALITY.md",
-    "references/pure-minimal-2.0.md",
     "scripts/check_completion.py",
     "scripts/package_skill.py",
     "scripts/coordinator.py",

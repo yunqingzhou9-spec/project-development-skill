@@ -59,6 +59,11 @@ For delegated development, pass the pinned [Ponytail](PONYTAIL.md) rules,
 their actual path and mode, the scope and candidate, and the applicable
 checks. Workers may choose useful optional skills within the same permissions.
 
+Frontend design is outside automatic skill selection and acquisition. Neither
+the main agent nor workers may choose, install or invoke a frontend design
+skill unless the user explicitly requests it. Respect existing project
+requirements. No design skill is required for functional work.
+
 For a demonstrated gap, check installed alternatives, then at most two
 focused searches and three serious candidates. Evaluate provenance, license,
 dependencies, compatibility and maintenance. Inspect instructions and scripts
@@ -77,16 +82,15 @@ block equivalent checks. Required independent roles cannot be simulated.
 
 | Output | Decisive evidence |
 | --- | --- |
-| UI | [Render and inspect](FRONTEND_QUALITY.md) the changed states, then exercise actual controls and recovery. |
+| Interactive software | Exercise the requested behavior, error paths and recovery against the agreed criteria. |
 | Data or automation | Use representative disposable data, check edge cases, repeat execution and partial failures against expected state. |
 | Document or slides | Open or render the delivered file, inspect the pages, check values, layout and links. |
 | Audio, video or motion | Inspect the exported sequence and timing, including transitions. Listen when sound matters. Identify unsupported checks. |
 | Skill | Try representative requests, near misses and exit in isolation. Distinguish host discovery from model behavior. Verify the installed package against source. |
 
 For development, verify the recorded Ponytail path, revision, mode, concrete
-reuse decision and checks. For UI, inspect candidate-bound screenshots and
-record interactions, visual defects and unverified platforms. These are
-workflow checks beyond what the structural checker verifies.
+reuse decision and checks. Report unverified behavior and platforms.
+These workflow checks go beyond what the structural checker verifies.
 
 Before delivery, audit the actual output from the user's and maintainer's
 perspective. Look for unmet intent, missing states, regressions, data exposure
